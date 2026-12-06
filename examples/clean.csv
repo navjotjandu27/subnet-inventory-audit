@@ -1,0 +1,5 @@
+name,vrf,cidr,gateway
+Office,corporate,192.0.2.0/26,192.0.2.1
+Transit,corporate,192.0.2.128/31,192.0.2.129
+Lab,lab,192.0.2.0/26,192.0.2.1
+IPv6 office,corporate,2001:db8:1::/64,2001:db8:1::1
